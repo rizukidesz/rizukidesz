@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rizukurizu/Favicon-Area/refs/heads/main/Akiyama.Mio.full.3511806.gif" alt="Rizki Fadhilah's GitHub Banner" width="100%" style="border-radius: 10px;">
+  <img src="banner.gif" alt="Rizki Fadhilah's GitHub Banner" width="100%" style="border-radius: 10px;">
 </p>
 
 <div align="center">
@@ -33,20 +33,15 @@ Ini beberapa bahasa dan teknologi yang lagi sering gue pake dan terus gue pelaja
 
 ---
 
-### 📊 Pantauan Aktivitas (GitHub Stats)
+### 📌 Proyek
 
-Biar keliatan progres ngodingnya, ini sedikit rangkuman aktivitas gue di GitHub:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizukurizu&show_icons=true&theme=gruvbox&hide_border=true&bg_color=282828&title_color=ebdbb2&text_color=ebdbb2" alt="Rizki's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizukurizu&layout=compact&theme=gruvbox&hide_border=true&bg_color=282828&title_color=ebdbb2&text_color=ebdbb2" alt="Top Languages" width="48%" />
-</p>
+* **[HG8245H5 Console](https://github.com/rizukidesz/huawei-hg8245h5-console)**: userscript pengganti tampilan bawaan router Huawei HG8245H5. Status perangkat, Wi-Fi, diagnosa, sampai audit keamanan ada di satu dasbor. [Cara pasangnya di sini](https://rizukidesz.github.io/huawei-hg8245h5-console/).
 
 ---
 
 ### 🤝 Let's Connect!
 
-Gue selalu *open* buat nambah relasi sama temen-temen mahasiswa, *developer*, atau siapa aja yang suka *tech*. Kalau mau ngajak diskusi, kolaborasi *project* bareng, atau sekadar *networking*, gas aja! 
+Gue selalu *open* buat nambah relasi sama temen-temen mahasiswa, *developer*, atau siapa aja yang suka *tech*. Kalau mau ngajak diskusi, kolaborasi *project* bareng, atau sekadar *networking*, gas aja! Soal proyek di atas, langsung buka [*issue*](https://github.com/rizukidesz/huawei-hg8245h5-console/issues).
 
 Jangan lupa *follow* profil gue ya, *let's build something awesome together!* ☕
 
