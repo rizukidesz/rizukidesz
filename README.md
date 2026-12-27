@@ -39,7 +39,6 @@ Ini beberapa bahasa dan teknologi yang lagi sering gue pake dan terus gue pelaja
 
 ### 📌 Proyek Pilihan
 
-* **[docs-template](https://github.com/rizukidesz/docs-template)**: template dokumentasi untuk GitHub Pages. Tekan *Use this template*, dokumentasimu tayang. [Demo hidup](https://rizukidesz.github.io/docs-template/). Satu dari 8 [koleksi template](https://github.com/search?q=owner%3Arizukidesz+template&type=repositories): docs, blog, portfolio, CV, landing, links, changelog, dan gallery. Jelajahi semuanya di [rizukidesz.github.io](https://rizukidesz.github.io/).
 * **[HG8245H5 Console](https://github.com/rizukidesz/huawei-hg8245h5-console)**: userscript pengganti tampilan bawaan router Huawei HG8245H5. Status perangkat, Wi-Fi, diagnosa, sampai audit keamanan ada di satu dasbor. [Cara pasangnya di sini](https://rizukidesz.github.io/huawei-hg8245h5-console/).
 * **[HG8245H5 Console ID](https://github.com/rizukidesz/hg8245h5-konsol)**: edisi Bahasa Indonesia dari konsol Huawei di atas.
 
