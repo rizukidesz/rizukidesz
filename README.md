@@ -1,56 +1,20 @@
-<p align="center">
-  <img src="banner.gif" alt="Rizki Fadhilah's GitHub Banner" width="100%" style="border-radius: 10px;">
-</p>
+[![Website RizukiDesz! Seekor kucing memandangi KRL di bawah langit malam Depok](assets/depok.webp)](https://rizukidesz.github.io/)
 
-<div align="center">
-  <h1>Hi there! 👋 Gue Rizki Fadhilah</h1>
-  <p><b>💻 Informatics Engineering Student | 📍 Depok, Indonesia</b></p>
-  <p><i>"Above the sky, there is still another sky."</i> ✨</p>
-  <p>
-    <img src="https://img.shields.io/github/followers/rizukidesz?style=social" alt="Followers"/>
-    <img src="https://img.shields.io/badge/Blog-rizukidesz.github.io-blue?style=social&logo=github" alt="Blog"/>
-  </p>
-</div>
+# Halo, gue Rizki Fadhilah
 
----
+Gue mahasiswa Teknik Informatika dari Depok. Gue suka ngulik tampilan web, termasuk halaman yang biasanya baru lu buka pas Wi-Fi di rumah ngadat.
 
-### 👨‍💻 Sedikit Tentang Gue
+`JavaScript` `HTML` `CSS` `Python` `Java` `Pascal`
 
-Halo! Kenalin gue Rizki, mahasiswa Teknik Informatika yang lagi seru-serunya ngulik dunia *software development*. Buat gue, tiap baris kode itu kayak teka-teki yang asyik buat dipecahin.
+## HG8245H5 Console
 
-Gue percaya kalau belajar di dunia teknologi itu nggak ada ujungnya, makanya gue selalu *excited* buat nyobain hal-hal baru. Pokoknya *keep leveling up!* 🚀
+Gue bikin ulang tampilan admin router Huawei HG8245H5. Begitu buka dasbornya, lu bisa lihat perangkat mana aja yang nyambung dan cek status internet. Kalau ada temen yang nanya password Wi-Fi, tinggal tunjukin kode QR.
 
----
+- [Ekstensi Chromium](https://github.com/rizukidesz/huawei-hg8245h5-extension#install) bisa lu pasang di Chrome tanpa Tampermonkey.
+- [Versi userscript](https://github.com/rizukidesz/huawei-hg8245h5-console#quickstart) cocok kalau lu udah pakai Tampermonkey atau Violentmonkey.
 
-### 🛠️ Tech Stack & "Mainan" Sehari-hari
+Kalau nemu bug, buka issue di repo yang lu pakai. Kasih tahu gue versi browser lu dan langkah yang bikin errornya muncul.
 
-Ini beberapa bahasa dan teknologi yang lagi sering gue pake dan terus gue pelajarin:
+## 200 bintang di browser
 
-<p align="center">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/pascal-%23E32E32.svg?style=for-the-badge&logo=delphi&logoColor=white" alt="Pascal"/>
-</p>
-
----
-
-### 📌 Proyek Pilihan
-
-* **[HG8245H5 Console](https://github.com/rizukidesz/huawei-hg8245h5-console)**: userscript pengganti tampilan bawaan router Huawei HG8245H5. Status perangkat, Wi-Fi, diagnosa, sampai audit keamanan ada di satu dasbor. [Cara pasangnya di sini](https://rizukidesz.github.io/huawei-hg8245h5-console/).
-* **[HG8245H5 Console ID](https://github.com/rizukidesz/hg8245h5-konsol)**: edisi Bahasa Indonesia dari konsol Huawei di atas.
-
----
-
-### 🤝 Let's Connect!
-
-Gue selalu *open* buat nambah relasi sama temen-temen mahasiswa, *developer*, atau siapa aja yang suka *tech*. Kalau mau ngajak diskusi, kolaborasi *project* bareng, atau sekadar *networking*, gas aja! Soal proyek di atas, langsung buka *issue* di repo masing-masing.
-
-Jangan lupa *follow* profil gue ya, *let's build something awesome together!* ☕
-
-<p align="center">
-  <br>
-  <b>[ SYSTEM: READY_TO_CONNECT_AND_CODE ]</b>
-</p>
+Di [website gue](https://rizukidesz.github.io/), gue pakai [JavaScript dan Canvas](https://github.com/rizukidesz/rizukidesz.github.io/blob/main/script.js) buat gambar 200 bintang. Kalau lu buka di laptop, tekan <kbd>h</kbd> terus coba kejar satu bintang pakai kursor. Dia bakal kabur.
